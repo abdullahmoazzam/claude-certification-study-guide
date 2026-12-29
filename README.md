@@ -63,4 +63,4 @@ This project is independent and is not affiliated with or endorsed by Anthropic.
 
 ## License
 
-The text in this repository is shared under [Creative Commons Attribution 4.0](LICENSE). You may copy and adapt it with credit and a link back.
+The text in this repository is shared under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). You may copy and adapt it with credit and a link back.

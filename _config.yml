@@ -1,0 +1,12 @@
+title: Claude Certification Study Guide
+tagline: CCAO-F, CCDV-F, CCDV-P, CCAR-F and CCAR-P
+description: Free study guide for the five Claude certification exams (CCAO-F, CCDV-F, CCDV-P, CCAR-F and CCAR-P), with exam facts, domain weights, a study order and reading lists.
+url: https://abdullahmoazzam.github.io
+baseurl: /claude-certification-study-guide
+author: Abdullah Moazzam
+lang: en
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - LICENSE
