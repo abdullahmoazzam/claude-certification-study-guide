@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="preload" href="{{ '/assets/figtree.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="name" href="{{ '/' | relative_url }}">Claude Certification Study Guide</a>
+      <nav aria-label="Pages">
+        {% assign codes = "ccao-f,ccdv-f,ccdv-p,ccar-f,ccar-p" | split: "," %}
+        {% for c in codes %}{% capture u %}/exams/{{ c }}.html{% endcapture %}
+        <a href="{{ u | relative_url }}"{% if page.url == u %} aria-current="page"{% endif %}>{{ c | upcase }}</a>{% endfor %}
+        <a href="{{ '/resources.html' | relative_url }}"{% if page.url == '/resources.html' %} aria-current="page"{% endif %}>Resources</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    {{ content | replace: '<th> </th>', '<th></th>' | replace: '<th>&nbsp;</th>', '<th></th>' }}
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Written by Abdullah Moazzam, who builds <a href="https://preptopus.com/?src=github">Preptopus</a>, a prep course for these exams. Found a mistake? <a href="https://github.com/abdullahmoazzam/claude-certification-study-guide/issues">Open an issue on GitHub</a>.</p>
+      <p>Independent, and not affiliated with or endorsed by Anthropic. Claude is a trademark of Anthropic.</p>
+    </div>
+  </footer>
+</body>
+</html>
